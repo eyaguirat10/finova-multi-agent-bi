@@ -3,6 +3,30 @@
 An automated BI pipeline (LangGraph) that turns official Findex, FAS and WDI data into 44 audited KPIs,
 then serves them in the FinOVA dashboard with a conversational assistant whose every number is verified.
 
+![The FinOVA overview for Tunisia, 2024](docs/screenshots/overview.png)
+
+**Made with** Python, LangGraph, DuckDB, FastAPI, React, TypeScript and Vite.
+
+## What it looks like
+
+The dashboard is available in French, English and Arabic, in light and dark.
+
+| Who is included, and who is not | Why people stay out |
+|---|---|
+| ![Gaps by gender, age, income, education and location](docs/screenshots/inequality.png) | ![Reported barriers to opening an account](docs/screenshots/exclusion.png) |
+
+Every figure has a "Why?" button: what it says, what it does not say, and where it comes from.
+
+![The explanation of the account ownership rate](docs/screenshots/why.png)
+
+| The agents and their last run | The audit of every published value |
+|---|---|
+| ![The agents, their status and their results](docs/screenshots/sources.png) | ![The audit verdict and its checks](docs/screenshots/audit.png) |
+
+![The sign in page](docs/screenshots/login.png)
+
+These screenshots come from a run on World Bank and IMF files downloaded on 29 December 2026. Their counts can differ a little from the [expected results](#expected-results), which use the team's files.
+
 **Team**: Najeh Ben Rebeh, Mohamed Ali Jabri, Farah Baklouti, Eya Guirat, Khalil Ben Youssef, Mohamed Khalil Kamessi
 **ESPRIT** — Advanced Data Science Project 2026
 
